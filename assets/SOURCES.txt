@@ -1,0 +1,11 @@
+NEXUS Gaming artwork
+
+Original code-native SVG scene illustrations created for this learning project.
+All depicted games and worlds are fictional. No external images, fonts, libraries, APIs, or paid services are required.
+
+hero-neon.svg / neon-frontier.svg: neon megacity, violet sun, elevated bridge and hooded traveller.
+orbital-zero.svg: orbital ring station above an ice planet.
+ashen-realms.svg: ancient sword, red moon, remote citadel and mountain chasm.
+apex-circuit.svg: neon raceway and futuristic sports car.
+deep-signal.svg: underwater research submarine and abyssal ruins.
+vanguard-six.svg: tactical operative at a rainlit city checkpoint.
