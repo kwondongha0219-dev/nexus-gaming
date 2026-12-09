@@ -4,7 +4,9 @@ An interactive gaming dashboard with local progression, SVG analytics, a fiction
 
 An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, runtime dependencies, backend or API keys are required.
 
-**Deployment status:** publication approved; deployment pending. Repository owner: `kwondongha0219-dev`. The project address being prepared is `https://kwondongha0219-dev.github.io/nexus-gaming/`; it is not a verified live link.
+**Live demo:** [NEXUS Gaming](https://kwondongha0219-dev.github.io/nexus-gaming/)
+
+Published from `main / (root)` on GitHub Pages. Verified December 8, 2026.
 
 ## Features
 
