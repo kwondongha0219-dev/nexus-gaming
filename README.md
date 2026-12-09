@@ -2,7 +2,7 @@
 
 An interactive gaming dashboard with local progression, SVG analytics, a fictional library and configurable settings.
 
-An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, runtime dependencies, backend or API keys are required.
+An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, build step, backend or API keys are required for the application. Optional visitor analytics is configured separately.
 
 **Live demo:** [NEXUS Gaming](https://kwondongha0219-dev.github.io/nexus-gaming/)
 
@@ -67,3 +67,7 @@ Browser data is local to the origin and is not included in the repository. All t
 Game and hero artwork consists of original bundled SVG scenes. See [asset credits](assets/SOURCES.txt). No external images or fonts are loaded.
 
 A source-code license has not been selected; third-party asset terms remain separate. This project is a portfolio/learning demonstration, not a claim of unaided authorship or a production service.
+
+## Visitor statistics
+
+Cloudflare Web Analytics is configured for this project. Counts begin with this installation; past visits cannot be recovered. See [analytics setup and privacy details](docs/ANALYTICS.md). The free application works when tracking is disabled or blocked.
